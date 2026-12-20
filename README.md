@@ -93,7 +93,7 @@ python -m pip install -r requirements.txt
 
 Запустить программу:
 
-python main.py
+python main_nvd.py
 
 Запустить тесты:
 
