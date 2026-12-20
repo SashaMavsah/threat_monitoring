@@ -1,0 +1,10 @@
+{
+    "suricata_log": "data/suricata.log",
+    "reports_dir": "reports",
+    "graphs_dir": "graphs",
+    "risk_thresholds": {
+        "low": 25,
+        "medium": 50,
+        "high": 75
+    }
+}

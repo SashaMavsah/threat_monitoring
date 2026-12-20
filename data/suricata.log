@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-19T00:08:04.168504+0000", "event_type": "dns", "src_ip": "192.168.1.58", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-19T00:08:58.168504+0000", "event_type": "dns", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-19T00:13:24.168504+0000", "event_type": "alert", "src_ip": "192.168.1.38", "dest_ip": "8.8.8.80", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-19T00:13:58.168504+0000", "event_type": "dns", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}

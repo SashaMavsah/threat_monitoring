@@ -1,0 +1,6 @@
+requests
+pandas
+matplotlib
+seaborn
+python-dotenv
+pytest
